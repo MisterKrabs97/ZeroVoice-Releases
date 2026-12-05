@@ -14,7 +14,7 @@ Keine Konten, keine Server für eure Stimmen, kein Chat und keine Werbung. Raum 
 2. Starte die Datei. ZeroVoice installiert sich nur für dein Windows-Konto; Administratorrechte sind nicht nötig.
 3. Meldet Windows „Der Computer wurde durch Windows geschützt“, klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**. Der Hinweis erscheint, weil der Installer (noch) nicht signiert ist.
 
-Danach aktualisiert sich ZeroVoice selbst: Gibt es eine neue Version, erscheint links unten **Auf … aktualisieren**. Ein Klick genügt; Einstellungen bleiben erhalten.
+Danach aktualisiert sich ZeroVoice selbst: Gibt es eine neue Version, erscheint links unten **Auf … aktualisieren**. Ein Klick genügt; Einstellungen bleiben erhalten. Sofort nachsehen kannst du unter **Einstellungen → Nach Updates suchen**.
 
 **Voraussetzungen:** Windows 10 (22H2) oder Windows 11, 64 Bit. Ein Headset wird empfohlen, damit kein Echo entsteht.
 
@@ -43,7 +43,7 @@ Wer den Raum erstellt, ist Gastgeber: Sein ZeroVoice vermittelt die Verbindungen
 **Sonstiges**
 - Spotify-Steuerung: Titel, Cover, Wiedergabe und Spotify-Lautstärke direkt in ZeroVoice, ohne zusätzliche Anmeldung.
 - Deutsch und Englisch.
-- Automatische Updates aus diesem Repository.
+- Automatische Updates aus diesem Repository, auf Wunsch auch sofort per **Nach Updates suchen**.
 - Diagnoseprotokoll bei Problemen (**Erweitert → Diagnoseprotokolle öffnen**), ohne Namen, Raumcodes oder Adressen.
 
 ## Privatsphäre
