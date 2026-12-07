@@ -16,7 +16,7 @@ Keine Konten, keine Server für eure Stimmen, kein Chat und keine Werbung. Raum 
 
 Danach aktualisiert sich ZeroVoice selbst: Gibt es eine neue Version, erscheint links unten **Auf … aktualisieren**. Ein Klick genügt; Einstellungen bleiben erhalten. Sofort nachsehen kannst du unter **Einstellungen → Nach Updates suchen**.
 
-**Vorabversionen:** Experimentelle Funktionen erscheinen zuerst als *Pre-release* auf der [Release-Seite](https://github.com/MisterKrabs97/ZeroVoice-Releases/releases). Das automatische Update bietet sie nicht an; wer sie ausprobieren will, installiert sie von Hand. Aktuell: **0.9.0 mit Spotify-Sync** – alle starten dieselbe Playlist in ihrem eigenen Spotify (ohne Zufallswiedergabe, ohne Jam) und schalten im Spotify-Feld **Sync** ein; ZeroVoice hält dann Titel, Pause und Position zusammen. Die nächste reguläre Version kommt wieder automatisch.
+**Vorabversionen:** Experimentelle Funktionen erscheinen manchmal zuerst als *Pre-release* auf der [Release-Seite](https://github.com/MisterKrabs97/ZeroVoice-Releases/releases). Das automatische Update bietet sie nicht an; wer sie ausprobieren will, installiert sie von Hand. Die nächste reguläre Version kommt danach wieder automatisch.
 
 **Voraussetzungen:** Windows 10 (22H2) oder Windows 11, 64 Bit. Ein Headset wird empfohlen, damit kein Echo entsteht.
 
@@ -34,6 +34,7 @@ Wer den Raum erstellt, ist Gastgeber: Sein ZeroVoice vermittelt die Verbindungen
 - Direkte, verschlüsselte Verbindung zwischen den PCs (WebRTC) für bis zu fünf Personen.
 - Auf geringe Latenz ausgelegt: Opus-Codec mit 5-ms-Blöcken und 64 kbit/s, Windows-Low-Latency-Modus, wenn der Treiber ihn bietet, und ein Empfangspuffer, der sich bei Aussetzern anpasst und danach wieder schrumpft.
 - **Rauschunterdrückung** per Knopf: filtert Lüfter, Rauschen und Brummen, auch während du sprichst – ohne spürbare Verzögerung.
+- **Echounterdrückung** zum Einschalten (Einstellungen → Mikrofon): Hören sich andere über dein Mikrofon selbst, etwa bei manchen Funk-Headsets, entfernt ZeroVoice dieses Echo – nur auf deinem PC und ohne zusätzliche Verzögerung.
 
 **Steuerung**
 - Mikrofon stummschalten, Raumton abschalten und Ausgabelautstärke direkt in der unteren Leiste.
@@ -44,6 +45,7 @@ Wer den Raum erstellt, ist Gastgeber: Sein ZeroVoice vermittelt die Verbindungen
 
 **Sonstiges**
 - Spotify-Steuerung: Titel, Cover, Wiedergabe und Spotify-Lautstärke direkt in ZeroVoice, ohne zusätzliche Anmeldung.
+- **Spotify-Sync (experimentell):** Mit dem Knopf **Sync** in der Spotify-Karte hören alle im Raum Spotify an derselben Stelle, jeder mit dem eigenen Konto und ohne Spotify Jam. Alle starten dafür dieselbe Playlist ohne Zufallswiedergabe; der Gastgeber gibt den Takt vor. Anfangs aus, jederzeit ein- und ausschaltbar. Es wird keine Musik übertragen.
 - Deutsch und Englisch.
 - Automatische Updates aus diesem Repository, auf Wunsch auch sofort per **Nach Updates suchen**.
 - Diagnoseprotokoll bei Problemen (**Erweitert → Diagnoseprotokolle öffnen**), ohne Namen, Raumcodes oder Adressen.
