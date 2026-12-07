@@ -16,6 +16,8 @@ Keine Konten, keine Server für eure Stimmen, kein Chat und keine Werbung. Raum 
 
 Danach aktualisiert sich ZeroVoice selbst: Gibt es eine neue Version, erscheint links unten **Auf … aktualisieren**. Ein Klick genügt; Einstellungen bleiben erhalten. Sofort nachsehen kannst du unter **Einstellungen → Nach Updates suchen**.
 
+**Vorabversionen:** Experimentelle Funktionen erscheinen zuerst als *Pre-release* auf der [Release-Seite](https://github.com/MisterKrabs97/ZeroVoice-Releases/releases). Das automatische Update bietet sie nicht an; wer sie ausprobieren will, installiert sie von Hand. Aktuell: **0.9.0 mit Spotify-Sync** – alle starten dieselbe Playlist in ihrem eigenen Spotify (ohne Zufallswiedergabe, ohne Jam) und schalten im Spotify-Feld **Sync** ein; ZeroVoice hält dann Titel, Pause und Position zusammen. Die nächste reguläre Version kommt wieder automatisch.
+
 **Voraussetzungen:** Windows 10 (22H2) oder Windows 11, 64 Bit. Ein Headset wird empfohlen, damit kein Echo entsteht.
 
 ## So funktioniert's
